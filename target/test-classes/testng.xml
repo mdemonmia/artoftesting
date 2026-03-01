@@ -1,0 +1,23 @@
+
+
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Art of Test Suite">
+    <test name="ArtTest">
+        <classes>
+            <class name="com.example.new_project.testcase.simpleSiteTestcase"/> 
+			<class name="com.example.new_project.testcase.whatManualtestcase"/> 
+			<class name="com.example.new_project.testcase.manualTutorialtestcase"/> 
+			<class name="com.example.new_project.testcase.ScenarioTestcase"/> 
+			<class name="com.example.new_project.testcase.APItutorialTestcase"/> 
+			<class name="com.example.new_project.testcase.wiAutomationTestcase"/> 
+			<class name="com.example.new_project.testcase.SeleniumTutorialTestcase"/> 
+			<class name="com.example.new_project.testcase.Selenium_TutorialTestcase"/> 
+			<class name="com.example.new_project.testcase.Katalon_StudioTestcase"/> 
+			<class name="com.example.new_project.testcase.TestNG_TutorialTestcase"/> 
+			<class name="com.example.new_project.testcase.Java_TutorialTestcase"/> 
+			<class name="com.example.new_project.testcase.Performance_Testing_Testcase"/> 
+			<class name="com.example.new_project.testcase.Jmeter_Tutorial_Testcase"/> 
+			<class name="com.example.new_project.testcase.Java_Interview_Testcase"/>
+        </classes>
+    </test>
+</suite>

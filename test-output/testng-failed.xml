@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Art of Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="ArtTest(failed)">
+    <classes>
+      <class name="com.example.new_project.testcase.manualTutorialtestcase">
+        <methods>
+          <include name="manualtestTestcase2"/>
+          <include name="manualtestErrorDefectReport"/>
+          <include name="manualtestErrorDefect2"/>
+          <include name="manualtestPartition"/>
+          <include name="setup"/>
+          <include name="manualLST1"/>
+          <include name="teardown"/>
+          <include name="manualtestPriority"/>
+          <include name="manualtestStrategy2"/>
+          <include name="manualtesteffectTestcase2"/>
+          <include name="manualtestTestTemplate2"/>
+          <include name="manualtestBoundary"/>
+          <include name="manualtestTechniques"/>
+          <include name="manualtestErrorDefectLife"/>
+          <include name="manualtestPlan2"/>
+          <include name="manualtestScenarioDefination2"/>
+          <include name="manualtestTracebilityMatrix"/>
+          <include name="manualtestDesign"/>
+          <include name="manualtestTechniques2"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.manualTutorialtestcase -->
+      <class name="com.example.new_project.testcase.APItutorialTestcase">
+        <methods>
+          <include name="setup"/>
+          <include name="clickRestAPI"/>
+          <include name="teardown"/>
+          <include name="clickAPIBasics"/>
+          <include name="clickAPIInterview"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.APItutorialTestcase -->
+      <class name="com.example.new_project.testcase.SeleniumTutorialTestcase">
+        <methods>
+          <include name="clickSelenium_Tutorial_driver_Achitechture"/>
+          <include name="clickSelenium_Tutorial_driver_Findelements"/>
+          <include name="clickSelenium_Tutorial_driver_BrowserSetup"/>
+          <include name="setup"/>
+          <include name="clickSelenium_Tutorial_driver_Setup"/>
+          <include name="teardown"/>
+          <include name="clickSelenium_Tutorial_driver_Intro"/>
+          <include name="clickSelenium_Tutorial_driver_BrowserWaits"/>
+          <include name="clickSelenium_Tutorial_driver_BrowserCommand"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.SeleniumTutorialTestcase -->
+      <class name="com.example.new_project.testcase.ScenarioTestcase">
+        <methods>
+          <include name="clickATM"/>
+          <include name="clickOES"/>
+          <include name="clickKindle"/>
+          <include name="clickSTAPLER"/>
+          <include name="clickGS"/>
+          <include name="clickTRA"/>
+          <include name="teardown"/>
+          <include name="clickPen"/>
+          <include name="clickWap"/>
+          <include name="clickChair"/>
+          <include name="clickYTB"/>
+          <include name="clickFRS"/>
+          <include name="clickLIG"/>
+          <include name="clickPencil"/>
+          <include name="clickHMS"/>
+          <include name="clickWW"/>
+          <include name="clickMoven"/>
+          <include name="clickMP"/>
+          <include name="clickGmail"/>
+          <include name="clickFan"/>
+          <include name="clickWBT"/>
+          <include name="clickCar"/>
+          <include name="clickTable"/>
+          <include name="clickKB"/>
+          <include name="clickWBM"/>
+          <include name="setup"/>
+          <include name="clickCoffee"/>
+          <include name="clickWB"/>
+          <include name="clickBike"/>
+          <include name="clickTV"/>
+          <include name="clickNotepad"/>
+          <include name="clickRP"/>
+          <include name="clickCalculator"/>
+          <include name="clickEcommerce"/>
+          <include name="clickRC"/>
+          <include name="clickDate"/>
+          <include name="clickDoor"/>
+          <include name="clickFacebook"/>
+          <include name="clickLIFT"/>
+          <include name="clickMouse"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.ScenarioTestcase -->
+      <class name="com.example.new_project.testcase.Katalon_StudioTestcase">
+        <methods>
+          <include name="click_Katalon_Studio_Script_Testcase"/>
+          <include name="click_APIAutomation"/>
+          <include name="setup"/>
+          <include name="click_Katalon_Studio_Rest_API"/>
+          <include name="teardown"/>
+          <include name="click_MobileAutomation"/>
+          <include name="click_Katalon_Studio_Manual_Testcase"/>
+          <include name="click_Katalon_Studio_Record"/>
+          <include name="click_Katalon_Studio"/>
+          <include name="click_OtherAutomation"/>
+          <include name="click_Katalon_Studio_IDE"/>
+          <include name="click_WebAutomation"/>
+          <include name="click_Introduction"/>
+          <include name="click_Katalon_Studio_Set"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.Katalon_StudioTestcase -->
+      <class name="com.example.new_project.testcase.wiAutomationTestcase">
+        <methods>
+          <include name="clickAutomate"/>
+          <include name="clickAutomated"/>
+          <include name="clickWeAutomate"/>
+          <include name="setup"/>
+          <include name="clickAutomationTesting"/>
+          <include name="teardown"/>
+          <include name="clickNotAutomated"/>
+          <include name="clickAutoPopular"/>
+          <include name="clickWIAutomation"/>
+          <include name="clickAutoourtute"/>
+          <include name="clickAutoMyths"/>
+          <include name="clickNotAutomate"/>
+          <include name="clickAutoProcess"/>
+          <include name="clickAutoFrame"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.wiAutomationTestcase -->
+      <class name="com.example.new_project.testcase.Java_Interview_Testcase">
+        <methods>
+          <include name="Click_Java_QA_Interview"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.Java_Interview_Testcase -->
+      <class name="com.example.new_project.testcase.Jmeter_Tutorial_Testcase">
+        <methods>
+          <include name="Jmeter_Performance_Test_Website_Rest_API"/>
+          <include name="Jmeter_Performance_Test_Distributed_Load_Testing"/>
+          <include name="Jmeter_Performance_Test_Website_Soap_Web"/>
+          <include name="teardown"/>
+          <include name="Jmeter_Performance_Test_Website_Database_Performance"/>
+          <include name="Jmeter_Performance_Test_Website"/>
+          <include name="Jmeter_Performance_Test_Handling_File_Upload"/>
+          <include name="Jmeter_Performance_Test_Website_Parameter"/>
+          <include name="Jmeter_Config_Element"/>
+          <include name="Jmeter_Performance_Test_Website_Record"/>
+          <include name="Jmeter_Test_Plan"/>
+          <include name="Jmeter_Download_Install_click"/>
+          <include name="Jmeter_Performance_Test_Beanshell_Scripting"/>
+          <include name="Jmeter_Sampler"/>
+          <include name="Jmeter_Pre_Processor"/>
+          <include name="wiJmeter_click"/>
+          <include name="Jmeter_Listeners"/>
+          <include name="setup"/>
+          <include name="Jmeter_Performance_Test_Jmeter_Result_Analysis"/>
+          <include name="Jmeter_Thread_Group"/>
+          <include name="Jmeter_Logic_Controller"/>
+          <include name="Jmeter_Timers"/>
+          <include name="Jmeter_Post_Processor"/>
+          <include name="Jmeter_Performance_Test_Website_Corelation"/>
+          <include name="Jmeter_Assertions"/>
+          <include name="Jmeter_Performance_Test_Running_Junit_Test"/>
+          <include name="Jmeter_Performance_Test_Open_Source"/>
+          <include name="Jmeter_Performance_Test_Website_FTP_Server_Performance"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.Jmeter_Tutorial_Testcase -->
+      <class name="com.example.new_project.testcase.TestNG_TutorialTestcase">
+        <methods>
+          <include name="click_testngTutorial"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="click_testngInterview"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.TestNG_TutorialTestcase -->
+      <class name="com.example.new_project.testcase.Performance_Testing_Testcase">
+        <methods>
+          <include name="click_performance_types"/>
+          <include name="click_performance_testing"/>
+          <include name="click_performance_testing_tools"/>
+          <include name="click_performance_tools"/>
+          <include name="click_performance_process"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="click_performance_required"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.Performance_Testing_Testcase -->
+      <class name="com.example.new_project.testcase.Selenium_TutorialTestcase">
+        <methods>
+          <include name="click_WebDriver_Inter_Ques"/>
+          <include name="click_Locator"/>
+          <include name="click_Java_Training"/>
+          <include name="click_WebDriver_DB_Tutorial"/>
+          <include name="click_WebDriver_testNG_Tutorial"/>
+          <include name="setup"/>
+          <include name="click_WebDriver_FAQs"/>
+          <include name="click_WebDriver_Framework"/>
+          <include name="teardown"/>
+          <include name="click_WebDriver_Tutorial"/>
+          <include name="click_WebDriver_Other_tutorial"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.Selenium_TutorialTestcase -->
+      <class name="com.example.new_project.testcase.Java_TutorialTestcase">
+        <methods>
+          <include name="click_Java_Introduction"/>
+          <include name="click_Java_Collection_testcase"/>
+          <include name="click_Java_String_Handling_testcase"/>
+          <include name="click_Java_Download_Install_testcase"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="click_Java_Exception_Handling_testcase"/>
+          <include name="click_Java_Basic_Program_testcase"/>
+          <include name="click_Java_Object_Oriented_testcase"/>
+        </methods>
+      </class> <!-- com.example.new_project.testcase.Java_TutorialTestcase -->
+    </classes>
+  </test> <!-- ArtTest(failed) -->
+</suite> <!-- Failed suite [Art of Test Suite] -->

@@ -1,0 +1,711 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="166" passed="166" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-20T14:24:44 PST" name="Art of Test Suite" finished-at="2026-02-20T14:40:27 PST" duration-ms="943025">
+    <groups>
+    </groups>
+    <test started-at="2026-02-20T14:24:44 PST" name="ArtTest" finished-at="2026-02-20T14:40:27 PST" duration-ms="943025">
+      <class name="com.example.new_project.testcase.TestNG_TutorialTestcase">
+        <test-method signature="click_testngTutorial()[pri:1, instance:com.example.new_project.testcase.TestNG_TutorialTestcase@63070bab]" started-at="2026-02-20T14:35:36 PST" name="click_testngTutorial" finished-at="2026-02-20T14:35:58 PST" duration-ms="22917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_testngTutorial -->
+        <test-method signature="click_testngInterview()[pri:2, instance:com.example.new_project.testcase.TestNG_TutorialTestcase@63070bab]" started-at="2026-02-20T14:35:58 PST" name="click_testngInterview" finished-at="2026-02-20T14:36:02 PST" duration-ms="3573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_testngInterview -->
+      </class> <!-- com.example.new_project.testcase.TestNG_TutorialTestcase -->
+      <class name="com.example.new_project.testcase.Java_TutorialTestcase">
+        <test-method signature="click_Java_Introduction()[pri:1, instance:com.example.new_project.testcase.Java_TutorialTestcase@68e5eea7]" started-at="2026-02-20T14:36:02 PST" name="click_Java_Introduction" finished-at="2026-02-20T14:36:11 PST" duration-ms="8962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Java_Introduction -->
+        <test-method signature="click_Java_Download_Install_testcase()[pri:2, instance:com.example.new_project.testcase.Java_TutorialTestcase@68e5eea7]" started-at="2026-02-20T14:36:11 PST" name="click_Java_Download_Install_testcase" finished-at="2026-02-20T14:36:17 PST" duration-ms="6224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Java_Download_Install_testcase -->
+        <test-method signature="click_Java_Basic_Program_testcase()[pri:3, instance:com.example.new_project.testcase.Java_TutorialTestcase@68e5eea7]" started-at="2026-02-20T14:36:17 PST" name="click_Java_Basic_Program_testcase" finished-at="2026-02-20T14:36:25 PST" duration-ms="8082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Java_Basic_Program_testcase -->
+        <test-method signature="click_Java_Object_Oriented_testcase()[pri:4, instance:com.example.new_project.testcase.Java_TutorialTestcase@68e5eea7]" started-at="2026-02-20T14:36:25 PST" name="click_Java_Object_Oriented_testcase" finished-at="2026-02-20T14:36:31 PST" duration-ms="5239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Java_Object_Oriented_testcase -->
+        <test-method signature="click_Java_String_Handling_testcase()[pri:5, instance:com.example.new_project.testcase.Java_TutorialTestcase@68e5eea7]" started-at="2026-02-20T14:36:31 PST" name="click_Java_String_Handling_testcase" finished-at="2026-02-20T14:36:37 PST" duration-ms="6102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Java_String_Handling_testcase -->
+        <test-method signature="click_Java_Exception_Handling_testcase()[pri:6, instance:com.example.new_project.testcase.Java_TutorialTestcase@68e5eea7]" started-at="2026-02-20T14:36:37 PST" name="click_Java_Exception_Handling_testcase" finished-at="2026-02-20T14:36:43 PST" duration-ms="6566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Java_Exception_Handling_testcase -->
+        <test-method signature="click_Java_Collection_testcase()[pri:7, instance:com.example.new_project.testcase.Java_TutorialTestcase@68e5eea7]" started-at="2026-02-20T14:36:43 PST" name="click_Java_Collection_testcase" finished-at="2026-02-20T14:36:50 PST" duration-ms="6855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Java_Collection_testcase -->
+      </class> <!-- com.example.new_project.testcase.Java_TutorialTestcase -->
+      <class name="com.example.new_project.testcase.Selenium_TutorialTestcase">
+        <test-method signature="click_Locator()[pri:1, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:13 PST" name="click_Locator" finished-at="2026-02-20T14:34:15 PST" duration-ms="2980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Locator -->
+        <test-method signature="click_WebDriver_Tutorial()[pri:2, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:15 PST" name="click_WebDriver_Tutorial" finished-at="2026-02-20T14:34:19 PST" duration-ms="3395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_WebDriver_Tutorial -->
+        <test-method signature="click_WebDriver_testNG_Tutorial()[pri:3, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:19 PST" name="click_WebDriver_testNG_Tutorial" finished-at="2026-02-20T14:34:22 PST" duration-ms="2680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_WebDriver_testNG_Tutorial -->
+        <test-method signature="click_WebDriver_Framework()[pri:4, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:22 PST" name="click_WebDriver_Framework" finished-at="2026-02-20T14:34:25 PST" duration-ms="3355" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_WebDriver_Framework -->
+        <test-method signature="click_WebDriver_Other_tutorial()[pri:5, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:25 PST" name="click_WebDriver_Other_tutorial" finished-at="2026-02-20T14:34:28 PST" duration-ms="3222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_WebDriver_Other_tutorial -->
+        <test-method signature="click_WebDriver_Inter_Ques()[pri:6, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:28 PST" name="click_WebDriver_Inter_Ques" finished-at="2026-02-20T14:34:32 PST" duration-ms="3915" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_WebDriver_Inter_Ques -->
+        <test-method signature="click_WebDriver_DB_Tutorial()[pri:7, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:32 PST" name="click_WebDriver_DB_Tutorial" finished-at="2026-02-20T14:34:36 PST" duration-ms="4320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_WebDriver_DB_Tutorial -->
+        <test-method signature="click_WebDriver_FAQs()[pri:8, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:36 PST" name="click_WebDriver_FAQs" finished-at="2026-02-20T14:34:40 PST" duration-ms="3216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_WebDriver_FAQs -->
+        <test-method signature="click_Java_Training()[pri:9, instance:com.example.new_project.testcase.Selenium_TutorialTestcase@6f45df59]" started-at="2026-02-20T14:34:40 PST" name="click_Java_Training" finished-at="2026-02-20T14:34:43 PST" duration-ms="3517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Java_Training -->
+      </class> <!-- com.example.new_project.testcase.Selenium_TutorialTestcase -->
+      <class name="com.example.new_project.testcase.APItutorialTestcase">
+        <test-method signature="clickAPIBasics()[pri:1, instance:com.example.new_project.testcase.APItutorialTestcase@1dac5ef]" started-at="2026-02-20T14:32:15 PST" name="clickAPIBasics" finished-at="2026-02-20T14:32:19 PST" duration-ms="4248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAPIBasics -->
+        <test-method signature="clickRestAPI()[pri:2, instance:com.example.new_project.testcase.APItutorialTestcase@1dac5ef]" started-at="2026-02-20T14:32:19 PST" name="clickRestAPI" finished-at="2026-02-20T14:32:23 PST" duration-ms="3632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickRestAPI -->
+        <test-method signature="clickAPIInterview()[pri:3, instance:com.example.new_project.testcase.APItutorialTestcase@1dac5ef]" started-at="2026-02-20T14:32:23 PST" name="clickAPIInterview" finished-at="2026-02-20T14:32:26 PST" duration-ms="3256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAPIInterview -->
+      </class> <!-- com.example.new_project.testcase.APItutorialTestcase -->
+      <class name="com.example.new_project.testcase.Katalon_StudioTestcase">
+        <test-method signature="click_Introduction()[pri:1, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:34:43 PST" name="click_Introduction" finished-at="2026-02-20T14:34:47 PST" duration-ms="3441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Introduction -->
+        <test-method signature="click_WebAutomation()[pri:2, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:34:47 PST" name="click_WebAutomation" finished-at="2026-02-20T14:34:49 PST" duration-ms="2832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_WebAutomation -->
+        <test-method signature="click_MobileAutomation()[pri:3, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:34:49 PST" name="click_MobileAutomation" finished-at="2026-02-20T14:34:53 PST" duration-ms="3446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_MobileAutomation -->
+        <test-method signature="click_APIAutomation()[pri:4, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:34:53 PST" name="click_APIAutomation" finished-at="2026-02-20T14:34:57 PST" duration-ms="4319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_APIAutomation -->
+        <test-method signature="click_OtherAutomation()[pri:5, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:34:57 PST" name="click_OtherAutomation" finished-at="2026-02-20T14:35:00 PST" duration-ms="3181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_OtherAutomation -->
+        <test-method signature="click_Katalon_Studio()[pri:6, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:35:00 PST" name="click_Katalon_Studio" finished-at="2026-02-20T14:35:06 PST" duration-ms="5181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Katalon_Studio -->
+        <test-method signature="click_Katalon_Studio_Set()[pri:7, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:35:06 PST" name="click_Katalon_Studio_Set" finished-at="2026-02-20T14:35:11 PST" duration-ms="5109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Katalon_Studio_Set -->
+        <test-method signature="click_Katalon_Studio_IDE()[pri:8, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:35:11 PST" name="click_Katalon_Studio_IDE" finished-at="2026-02-20T14:35:15 PST" duration-ms="4316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Katalon_Studio_IDE -->
+        <test-method signature="click_Katalon_Studio_Record()[pri:9, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:35:15 PST" name="click_Katalon_Studio_Record" finished-at="2026-02-20T14:35:20 PST" duration-ms="5502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Katalon_Studio_Record -->
+        <test-method signature="click_Katalon_Studio_Manual_Testcase()[pri:10, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:35:20 PST" name="click_Katalon_Studio_Manual_Testcase" finished-at="2026-02-20T14:35:25 PST" duration-ms="4621" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Katalon_Studio_Manual_Testcase -->
+        <test-method signature="click_Katalon_Studio_Script_Testcase()[pri:11, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:35:25 PST" name="click_Katalon_Studio_Script_Testcase" finished-at="2026-02-20T14:35:30 PST" duration-ms="4931" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Katalon_Studio_Script_Testcase -->
+        <test-method signature="click_Katalon_Studio_Rest_API()[pri:12, instance:com.example.new_project.testcase.Katalon_StudioTestcase@38e79ae3]" started-at="2026-02-20T14:35:30 PST" name="click_Katalon_Studio_Rest_API" finished-at="2026-02-20T14:35:36 PST" duration-ms="5480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Katalon_Studio_Rest_API -->
+      </class> <!-- com.example.new_project.testcase.Katalon_StudioTestcase -->
+      <class name="com.example.new_project.testcase.manualTutorialtestcase">
+        <test-method signature="manualTutorial()[pri:1, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:25:35 PST" name="manualTutorial" finished-at="2026-02-20T14:25:39 PST" duration-ms="4601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualTutorial -->
+        <test-method signature="manualchecklist()[pri:2, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:25:39 PST" name="manualchecklist" finished-at="2026-02-20T14:25:44 PST" duration-ms="4347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualchecklist -->
+        <test-method signature="manualTypes()[pri:3, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:25:44 PST" name="manualTypes" finished-at="2026-02-20T14:25:49 PST" duration-ms="4809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualTypes -->
+        <test-method signature="manualBetween()[pri:4, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:25:49 PST" name="manualBetween" finished-at="2026-02-20T14:25:53 PST" duration-ms="4747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualBetween -->
+        <test-method signature="manualScnerio()[pri:5, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:25:53 PST" name="manualScnerio" finished-at="2026-02-20T14:25:58 PST" duration-ms="4567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualScnerio -->
+        <test-method signature="manualExam()[pri:6, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:25:58 PST" name="manualExam" finished-at="2026-02-20T14:26:03 PST" duration-ms="4737" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualExam -->
+        <test-method signature="manualTools()[pri:7, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:03 PST" name="manualTools" finished-at="2026-02-20T14:26:06 PST" duration-ms="3500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualTools -->
+        <test-method signature="manualIQuestions()[pri:8, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:06 PST" name="manualIQuestions" finished-at="2026-02-20T14:26:10 PST" duration-ms="3515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualIQuestions -->
+        <test-method signature="manualAQuestions()[pri:9, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:10 PST" name="manualAQuestions" finished-at="2026-02-20T14:26:14 PST" duration-ms="4401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualAQuestions -->
+        <test-method signature="manualWIT()[pri:10, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:14 PST" name="manualWIT" finished-at="2026-02-20T14:26:20 PST" duration-ms="5785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualWIT -->
+        <test-method signature="manualAssurances()[pri:11, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:20 PST" name="manualAssurances" finished-at="2026-02-20T14:26:31 PST" duration-ms="11557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualAssurances -->
+        <test-method signature="manualVV()[pri:12, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:31 PST" name="manualVV" finished-at="2026-02-20T14:26:38 PST" duration-ms="6882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualVV -->
+        <test-method signature="manualSdlc()[pri:13, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:38 PST" name="manualSdlc" finished-at="2026-02-20T14:26:43 PST" duration-ms="4705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualSdlc -->
+        <test-method signature="manualStlc()[pri:14, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:43 PST" name="manualStlc" finished-at="2026-02-20T14:26:50 PST" duration-ms="7124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualStlc -->
+        <test-method signature="manualLunit1()[pri:15, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:50 PST" name="manualLunit1" finished-at="2026-02-20T14:26:57 PST" duration-ms="6780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualLunit1 -->
+        <test-method signature="manualLIT1()[pri:16, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:26:57 PST" name="manualLIT1" finished-at="2026-02-20T14:27:03 PST" duration-ms="5871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualLIT1 -->
+        <test-method signature="manualLAT1()[pri:17, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:03 PST" name="manualLAT1" finished-at="2026-02-20T14:27:08 PST" duration-ms="5537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualLAT1 -->
+        <test-method signature="manualLST1()[pri:17, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:08 PST" name="manualLST1" finished-at="2026-02-20T14:27:14 PST" duration-ms="5720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualLST1 -->
+        <test-method signature="manualtestDesign()[pri:18, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:14 PST" name="manualtestDesign" finished-at="2026-02-20T14:27:19 PST" duration-ms="4919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestDesign -->
+        <test-method signature="manualtestTechniques()[pri:19, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:19 PST" name="manualtestTechniques" finished-at="2026-02-20T14:27:24 PST" duration-ms="4661" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestTechniques -->
+        <test-method signature="manualtestPartition()[pri:20, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:24 PST" name="manualtestPartition" finished-at="2026-02-20T14:27:29 PST" duration-ms="5158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestPartition -->
+        <test-method signature="manualtestBoundary()[pri:21, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:29 PST" name="manualtestBoundary" finished-at="2026-02-20T14:27:34 PST" duration-ms="5380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestBoundary -->
+        <test-method signature="manualtestTechniques2()[pri:22, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:34 PST" name="manualtestTechniques2" finished-at="2026-02-20T14:27:39 PST" duration-ms="5010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestTechniques2 -->
+        <test-method signature="manualtestStrategy2()[pri:23, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:39 PST" name="manualtestStrategy2" finished-at="2026-02-20T14:27:43 PST" duration-ms="4083" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestStrategy2 -->
+        <test-method signature="manualtestPlan2()[pri:24, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:43 PST" name="manualtestPlan2" finished-at="2026-02-20T14:27:48 PST" duration-ms="4467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestPlan2 -->
+        <test-method signature="manualtestScenarioDefination2()[pri:25, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:48 PST" name="manualtestScenarioDefination2" finished-at="2026-02-20T14:27:54 PST" duration-ms="6068" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestScenarioDefination2 -->
+        <test-method signature="manualtestTestcase2()[pri:26, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:27:54 PST" name="manualtestTestcase2" finished-at="2026-02-20T14:28:02 PST" duration-ms="7754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestTestcase2 -->
+        <test-method signature="manualtestTestTemplate2()[pri:27, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:28:02 PST" name="manualtestTestTemplate2" finished-at="2026-02-20T14:28:11 PST" duration-ms="9084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestTestTemplate2 -->
+        <test-method signature="manualtesteffectTestcase2()[pri:28, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:28:11 PST" name="manualtesteffectTestcase2" finished-at="2026-02-20T14:28:18 PST" duration-ms="6956" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtesteffectTestcase2 -->
+        <test-method signature="manualtestErrorDefect2()[pri:29, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:28:18 PST" name="manualtestErrorDefect2" finished-at="2026-02-20T14:28:25 PST" duration-ms="7133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestErrorDefect2 -->
+        <test-method signature="manualtestErrorDefectReport()[pri:30, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:28:25 PST" name="manualtestErrorDefectReport" finished-at="2026-02-20T14:28:30 PST" duration-ms="5274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestErrorDefectReport -->
+        <test-method signature="manualtestErrorDefectLife()[pri:31, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:28:30 PST" name="manualtestErrorDefectLife" finished-at="2026-02-20T14:28:35 PST" duration-ms="5194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestErrorDefectLife -->
+        <test-method signature="manualtestPriority()[pri:32, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:28:35 PST" name="manualtestPriority" finished-at="2026-02-20T14:28:45 PST" duration-ms="9794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestPriority -->
+        <test-method signature="manualtestTracebilityMatrix()[pri:33, instance:com.example.new_project.testcase.manualTutorialtestcase@4e3958e7]" started-at="2026-02-20T14:28:45 PST" name="manualtestTracebilityMatrix" finished-at="2026-02-20T14:28:53 PST" duration-ms="8449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- manualtestTracebilityMatrix -->
+      </class> <!-- com.example.new_project.testcase.manualTutorialtestcase -->
+      <class name="com.example.new_project.testcase.Jmeter_Tutorial_Testcase">
+        <test-method signature="wiJmeter_click()[pri:1, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:37:12 PST" name="wiJmeter_click" finished-at="2026-02-20T14:37:18 PST" duration-ms="6376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- wiJmeter_click -->
+        <test-method signature="Jmeter_Download_Install_click()[pri:2, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:37:18 PST" name="Jmeter_Download_Install_click" finished-at="2026-02-20T14:37:25 PST" duration-ms="6350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Download_Install_click -->
+        <test-method signature="Jmeter_Test_Plan()[pri:3, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:37:25 PST" name="Jmeter_Test_Plan" finished-at="2026-02-20T14:37:30 PST" duration-ms="5220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Test_Plan -->
+        <test-method signature="Jmeter_Thread_Group()[pri:4, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:37:30 PST" name="Jmeter_Thread_Group" finished-at="2026-02-20T14:37:36 PST" duration-ms="6238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Thread_Group -->
+        <test-method signature="Jmeter_Sampler()[pri:5, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:37:36 PST" name="Jmeter_Sampler" finished-at="2026-02-20T14:37:42 PST" duration-ms="5909" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Sampler -->
+        <test-method signature="Jmeter_Logic_Controller()[pri:6, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:37:42 PST" name="Jmeter_Logic_Controller" finished-at="2026-02-20T14:37:51 PST" duration-ms="8607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Logic_Controller -->
+        <test-method signature="Jmeter_Listeners()[pri:7, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:37:51 PST" name="Jmeter_Listeners" finished-at="2026-02-20T14:38:00 PST" duration-ms="9377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Listeners -->
+        <test-method signature="Jmeter_Timers()[pri:8, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:00 PST" name="Jmeter_Timers" finished-at="2026-02-20T14:38:07 PST" duration-ms="7431" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Timers -->
+        <test-method signature="Jmeter_Assertions()[pri:9, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:07 PST" name="Jmeter_Assertions" finished-at="2026-02-20T14:38:17 PST" duration-ms="9329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Assertions -->
+        <test-method signature="Jmeter_Config_Element()[pri:10, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:17 PST" name="Jmeter_Config_Element" finished-at="2026-02-20T14:38:24 PST" duration-ms="7462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Config_Element -->
+        <test-method signature="Jmeter_Pre_Processor()[pri:11, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:24 PST" name="Jmeter_Pre_Processor" finished-at="2026-02-20T14:38:31 PST" duration-ms="6792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Pre_Processor -->
+        <test-method signature="Jmeter_Post_Processor()[pri:12, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:31 PST" name="Jmeter_Post_Processor" finished-at="2026-02-20T14:38:37 PST" duration-ms="5829" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Post_Processor -->
+        <test-method signature="Jmeter_Performance_Test_Website()[pri:13, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:37 PST" name="Jmeter_Performance_Test_Website" finished-at="2026-02-20T14:38:43 PST" duration-ms="6436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Website -->
+        <test-method signature="Jmeter_Performance_Test_Website_Record()[pri:14, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:43 PST" name="Jmeter_Performance_Test_Website_Record" finished-at="2026-02-20T14:38:48 PST" duration-ms="4727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Website_Record -->
+        <test-method signature="Jmeter_Performance_Test_Website_Parameter()[pri:15, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:48 PST" name="Jmeter_Performance_Test_Website_Parameter" finished-at="2026-02-20T14:38:54 PST" duration-ms="6253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Website_Parameter -->
+        <test-method signature="Jmeter_Performance_Test_Website_Corelation()[pri:16, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:38:54 PST" name="Jmeter_Performance_Test_Website_Corelation" finished-at="2026-02-20T14:39:00 PST" duration-ms="5624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Website_Corelation -->
+        <test-method signature="Jmeter_Performance_Test_Website_Rest_API()[pri:17, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:00 PST" name="Jmeter_Performance_Test_Website_Rest_API" finished-at="2026-02-20T14:39:05 PST" duration-ms="5204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Website_Rest_API -->
+        <test-method signature="Jmeter_Performance_Test_Website_Soap_Web()[pri:18, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:05 PST" name="Jmeter_Performance_Test_Website_Soap_Web" finished-at="2026-02-20T14:39:10 PST" duration-ms="4563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Website_Soap_Web -->
+        <test-method signature="Jmeter_Performance_Test_Website_Database_Performance()[pri:19, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:10 PST" name="Jmeter_Performance_Test_Website_Database_Performance" finished-at="2026-02-20T14:39:15 PST" duration-ms="5799" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Website_Database_Performance -->
+        <test-method signature="Jmeter_Performance_Test_Website_FTP_Server_Performance()[pri:20, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:15 PST" name="Jmeter_Performance_Test_Website_FTP_Server_Performance" finished-at="2026-02-20T14:39:21 PST" duration-ms="5595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Website_FTP_Server_Performance -->
+        <test-method signature="Jmeter_Performance_Test_Jmeter_Result_Analysis()[pri:21, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:21 PST" name="Jmeter_Performance_Test_Jmeter_Result_Analysis" finished-at="2026-02-20T14:39:26 PST" duration-ms="5395" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Jmeter_Result_Analysis -->
+        <test-method signature="Jmeter_Performance_Test_Distributed_Load_Testing()[pri:22, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:26 PST" name="Jmeter_Performance_Test_Distributed_Load_Testing" finished-at="2026-02-20T14:39:31 PST" duration-ms="4433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Distributed_Load_Testing -->
+        <test-method signature="Jmeter_Performance_Test_Beanshell_Scripting()[pri:23, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:31 PST" name="Jmeter_Performance_Test_Beanshell_Scripting" finished-at="2026-02-20T14:39:35 PST" duration-ms="4113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Beanshell_Scripting -->
+        <test-method signature="Jmeter_Performance_Test_Handling_File_Upload()[pri:24, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:35 PST" name="Jmeter_Performance_Test_Handling_File_Upload" finished-at="2026-02-20T14:39:40 PST" duration-ms="4968" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Handling_File_Upload -->
+        <test-method signature="Jmeter_Performance_Test_Running_Junit_Test()[pri:25, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:40 PST" name="Jmeter_Performance_Test_Running_Junit_Test" finished-at="2026-02-20T14:39:47 PST" duration-ms="7016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Running_Junit_Test -->
+        <test-method signature="Jmeter_Performance_Test_Open_Source()[pri:26, instance:com.example.new_project.testcase.Jmeter_Tutorial_Testcase@2d2ffcb7]" started-at="2026-02-20T14:39:47 PST" name="Jmeter_Performance_Test_Open_Source" finished-at="2026-02-20T14:39:53 PST" duration-ms="6082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Jmeter_Performance_Test_Open_Source -->
+      </class> <!-- com.example.new_project.testcase.Jmeter_Tutorial_Testcase -->
+      <class name="com.example.new_project.testcase.Performance_Testing_Testcase">
+        <test-method signature="click_performance_testing()[pri:1, instance:com.example.new_project.testcase.Performance_Testing_Testcase@291b4bf5]" started-at="2026-02-20T14:36:50 PST" name="click_performance_testing" finished-at="2026-02-20T14:36:54 PST" duration-ms="3938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_performance_testing -->
+        <test-method signature="click_performance_types()[pri:2, instance:com.example.new_project.testcase.Performance_Testing_Testcase@291b4bf5]" started-at="2026-02-20T14:36:54 PST" name="click_performance_types" finished-at="2026-02-20T14:36:58 PST" duration-ms="3896" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_performance_types -->
+        <test-method signature="click_performance_required()[pri:3, instance:com.example.new_project.testcase.Performance_Testing_Testcase@291b4bf5]" started-at="2026-02-20T14:36:58 PST" name="click_performance_required" finished-at="2026-02-20T14:37:01 PST" duration-ms="3467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_performance_required -->
+        <test-method signature="click_performance_process()[pri:4, instance:com.example.new_project.testcase.Performance_Testing_Testcase@291b4bf5]" started-at="2026-02-20T14:37:01 PST" name="click_performance_process" finished-at="2026-02-20T14:37:05 PST" duration-ms="3282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_performance_process -->
+        <test-method signature="click_performance_tools()[pri:5, instance:com.example.new_project.testcase.Performance_Testing_Testcase@291b4bf5]" started-at="2026-02-20T14:37:05 PST" name="click_performance_tools" finished-at="2026-02-20T14:37:08 PST" duration-ms="3631" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_performance_tools -->
+        <test-method signature="click_performance_testing_tools()[pri:6, instance:com.example.new_project.testcase.Performance_Testing_Testcase@291b4bf5]" started-at="2026-02-20T14:37:08 PST" name="click_performance_testing_tools" finished-at="2026-02-20T14:37:12 PST" duration-ms="3493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_performance_testing_tools -->
+      </class> <!-- com.example.new_project.testcase.Performance_Testing_Testcase -->
+      <class name="com.example.new_project.testcase.Java_Interview_Testcase">
+        <test-method signature="Click_Java_QA_Interview()[pri:1, instance:com.example.new_project.testcase.Java_Interview_Testcase@762ef0ea]" started-at="2026-02-20T14:39:53 PST" name="Click_Java_QA_Interview" finished-at="2026-02-20T14:40:27 PST" duration-ms="34371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Click_Java_QA_Interview -->
+      </class> <!-- com.example.new_project.testcase.Java_Interview_Testcase -->
+      <class name="com.example.new_project.testcase.wiAutomationTestcase">
+        <test-method signature="clickWIAutomation()[pri:1, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:26 PST" name="clickWIAutomation" finished-at="2026-02-20T14:32:30 PST" duration-ms="3348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickWIAutomation -->
+        <test-method signature="clickAutomationTesting()[pri:2, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:30 PST" name="clickAutomationTesting" finished-at="2026-02-20T14:32:33 PST" duration-ms="3195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAutomationTesting -->
+        <test-method signature="clickAutomate()[pri:3, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:33 PST" name="clickAutomate" finished-at="2026-02-20T14:32:36 PST" duration-ms="3658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAutomate -->
+        <test-method signature="clickNotAutomate()[pri:4, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:36 PST" name="clickNotAutomate" finished-at="2026-02-20T14:32:40 PST" duration-ms="3196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickNotAutomate -->
+        <test-method signature="clickWeAutomate()[pri:5, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:40 PST" name="clickWeAutomate" finished-at="2026-02-20T14:32:43 PST" duration-ms="3261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickWeAutomate -->
+        <test-method signature="clickAutomated()[pri:6, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:43 PST" name="clickAutomated" finished-at="2026-02-20T14:32:46 PST" duration-ms="3428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAutomated -->
+        <test-method signature="clickNotAutomated()[pri:7, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:46 PST" name="clickNotAutomated" finished-at="2026-02-20T14:32:50 PST" duration-ms="3400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickNotAutomated -->
+        <test-method signature="clickAutoProcess()[pri:8, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:50 PST" name="clickAutoProcess" finished-at="2026-02-20T14:32:53 PST" duration-ms="3638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAutoProcess -->
+        <test-method signature="clickAutoFrame()[pri:9, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:53 PST" name="clickAutoFrame" finished-at="2026-02-20T14:32:58 PST" duration-ms="4301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAutoFrame -->
+        <test-method signature="clickAutoMyths()[pri:10, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:32:58 PST" name="clickAutoMyths" finished-at="2026-02-20T14:33:01 PST" duration-ms="3378" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAutoMyths -->
+        <test-method signature="clickAutoPopular()[pri:11, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:33:01 PST" name="clickAutoPopular" finished-at="2026-02-20T14:33:05 PST" duration-ms="3462" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAutoPopular -->
+        <test-method signature="clickAutoourtute()[pri:12, instance:com.example.new_project.testcase.wiAutomationTestcase@5c90e579]" started-at="2026-02-20T14:33:05 PST" name="clickAutoourtute" finished-at="2026-02-20T14:33:08 PST" duration-ms="3446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAutoourtute -->
+      </class> <!-- com.example.new_project.testcase.wiAutomationTestcase -->
+      <class name="com.example.new_project.testcase.SeleniumTutorialTestcase">
+        <test-method signature="clickSelenium_Tutorial_driver_Intro()[pri:1, instance:com.example.new_project.testcase.SeleniumTutorialTestcase@58ea606c]" started-at="2026-02-20T14:33:08 PST" name="clickSelenium_Tutorial_driver_Intro" finished-at="2026-02-20T14:33:14 PST" duration-ms="5919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSelenium_Tutorial_driver_Intro -->
+        <test-method signature="clickSelenium_Tutorial_driver_Achitechture()[pri:2, instance:com.example.new_project.testcase.SeleniumTutorialTestcase@58ea606c]" started-at="2026-02-20T14:33:14 PST" name="clickSelenium_Tutorial_driver_Achitechture" finished-at="2026-02-20T14:33:20 PST" duration-ms="5819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSelenium_Tutorial_driver_Achitechture -->
+        <test-method signature="clickSelenium_Tutorial_driver_Setup()[pri:3, instance:com.example.new_project.testcase.SeleniumTutorialTestcase@58ea606c]" started-at="2026-02-20T14:33:20 PST" name="clickSelenium_Tutorial_driver_Setup" finished-at="2026-02-20T14:33:26 PST" duration-ms="5938" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSelenium_Tutorial_driver_Setup -->
+        <test-method signature="clickSelenium_Tutorial_driver_BrowserSetup()[pri:4, instance:com.example.new_project.testcase.SeleniumTutorialTestcase@58ea606c]" started-at="2026-02-20T14:33:26 PST" name="clickSelenium_Tutorial_driver_BrowserSetup" finished-at="2026-02-20T14:33:46 PST" duration-ms="20500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSelenium_Tutorial_driver_BrowserSetup -->
+        <test-method signature="clickSelenium_Tutorial_driver_Findelements()[pri:5, instance:com.example.new_project.testcase.SeleniumTutorialTestcase@58ea606c]" started-at="2026-02-20T14:33:46 PST" name="clickSelenium_Tutorial_driver_Findelements" finished-at="2026-02-20T14:33:52 PST" duration-ms="5519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSelenium_Tutorial_driver_Findelements -->
+        <test-method signature="clickSelenium_Tutorial_driver_BrowserCommand()[pri:6, instance:com.example.new_project.testcase.SeleniumTutorialTestcase@58ea606c]" started-at="2026-02-20T14:33:52 PST" name="clickSelenium_Tutorial_driver_BrowserCommand" finished-at="2026-02-20T14:34:00 PST" duration-ms="8569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSelenium_Tutorial_driver_BrowserCommand -->
+        <test-method signature="clickSelenium_Tutorial_driver_BrowserWaits()[pri:7, instance:com.example.new_project.testcase.SeleniumTutorialTestcase@58ea606c]" started-at="2026-02-20T14:34:00 PST" name="clickSelenium_Tutorial_driver_BrowserWaits" finished-at="2026-02-20T14:34:13 PST" duration-ms="12206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSelenium_Tutorial_driver_BrowserWaits -->
+      </class> <!-- com.example.new_project.testcase.SeleniumTutorialTestcase -->
+      <class name="com.example.new_project.testcase.ScenarioTestcase">
+        <test-method signature="clickATM()[pri:1, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:28:53 PST" name="clickATM" finished-at="2026-02-20T14:29:00 PST" duration-ms="6282" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickATM -->
+        <test-method signature="clickBike()[pri:2, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:00 PST" name="clickBike" finished-at="2026-02-20T14:29:05 PST" duration-ms="5388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickBike -->
+        <test-method signature="clickCalculator()[pri:3, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:05 PST" name="clickCalculator" finished-at="2026-02-20T14:29:15 PST" duration-ms="9614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCalculator -->
+        <test-method signature="clickCar()[pri:4, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:15 PST" name="clickCar" finished-at="2026-02-20T14:29:21 PST" duration-ms="6116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCar -->
+        <test-method signature="clickChair()[pri:5, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:21 PST" name="clickChair" finished-at="2026-02-20T14:29:27 PST" duration-ms="5760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickChair -->
+        <test-method signature="clickCoffee()[pri:6, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:27 PST" name="clickCoffee" finished-at="2026-02-20T14:29:33 PST" duration-ms="6082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCoffee -->
+        <test-method signature="clickDate()[pri:7, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:33 PST" name="clickDate" finished-at="2026-02-20T14:29:39 PST" duration-ms="6306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickDate -->
+        <test-method signature="clickDoor()[pri:8, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:39 PST" name="clickDoor" finished-at="2026-02-20T14:29:45 PST" duration-ms="6086" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickDoor -->
+        <test-method signature="clickEcommerce()[pri:9, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:45 PST" name="clickEcommerce" finished-at="2026-02-20T14:29:50 PST" duration-ms="4584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickEcommerce -->
+        <test-method signature="clickFacebook()[pri:10, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:50 PST" name="clickFacebook" finished-at="2026-02-20T14:29:54 PST" duration-ms="4752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickFacebook -->
+        <test-method signature="clickFan()[pri:11, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:29:54 PST" name="clickFan" finished-at="2026-02-20T14:30:00 PST" duration-ms="5115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickFan -->
+        <test-method signature="clickFRS()[pri:12, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:00 PST" name="clickFRS" finished-at="2026-02-20T14:30:04 PST" duration-ms="4769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickFRS -->
+        <test-method signature="clickGmail()[pri:13, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:04 PST" name="clickGmail" finished-at="2026-02-20T14:30:10 PST" duration-ms="5734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickGmail -->
+        <test-method signature="clickGS()[pri:14, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:10 PST" name="clickGS" finished-at="2026-02-20T14:30:15 PST" duration-ms="4443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickGS -->
+        <test-method signature="clickHMS()[pri:15, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:15 PST" name="clickHMS" finished-at="2026-02-20T14:30:19 PST" duration-ms="4761" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickHMS -->
+        <test-method signature="clickKB()[pri:16, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:19 PST" name="clickKB" finished-at="2026-02-20T14:30:24 PST" duration-ms="4538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickKB -->
+        <test-method signature="clickKindle()[pri:17, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:24 PST" name="clickKindle" finished-at="2026-02-20T14:30:31 PST" duration-ms="7091" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickKindle -->
+        <test-method signature="clickLIFT()[pri:18, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:31 PST" name="clickLIFT" finished-at="2026-02-20T14:30:36 PST" duration-ms="5021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickLIFT -->
+        <test-method signature="clickLIG()[pri:19, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:36 PST" name="clickLIG" finished-at="2026-02-20T14:30:41 PST" duration-ms="4681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickLIG -->
+        <test-method signature="clickMP()[pri:20, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:41 PST" name="clickMP" finished-at="2026-02-20T14:30:46 PST" duration-ms="4988" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickMP -->
+        <test-method signature="clickMouse()[pri:21, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:46 PST" name="clickMouse" finished-at="2026-02-20T14:30:51 PST" duration-ms="4978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickMouse -->
+        <test-method signature="clickMoven()[pri:22, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:51 PST" name="clickMoven" finished-at="2026-02-20T14:30:57 PST" duration-ms="6153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickMoven -->
+        <test-method signature="clickNotepad()[pri:23, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:30:57 PST" name="clickNotepad" finished-at="2026-02-20T14:31:02 PST" duration-ms="4950" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickNotepad -->
+        <test-method signature="clickOES()[pri:24, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:02 PST" name="clickOES" finished-at="2026-02-20T14:31:06 PST" duration-ms="4475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickOES -->
+        <test-method signature="clickPen()[pri:25, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:06 PST" name="clickPen" finished-at="2026-02-20T14:31:11 PST" duration-ms="4962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickPen -->
+        <test-method signature="clickPencil()[pri:26, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:11 PST" name="clickPencil" finished-at="2026-02-20T14:31:16 PST" duration-ms="4528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickPencil -->
+        <test-method signature="clickRP()[pri:27, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:16 PST" name="clickRP" finished-at="2026-02-20T14:31:21 PST" duration-ms="5635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickRP -->
+        <test-method signature="clickRC()[pri:28, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:21 PST" name="clickRC" finished-at="2026-02-20T14:31:26 PST" duration-ms="4443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickRC -->
+        <test-method signature="clickSTAPLER()[pri:29, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:26 PST" name="clickSTAPLER" finished-at="2026-02-20T14:31:31 PST" duration-ms="5102" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickSTAPLER -->
+        <test-method signature="clickTable()[pri:30, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:31 PST" name="clickTable" finished-at="2026-02-20T14:31:35 PST" duration-ms="4534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickTable -->
+        <test-method signature="clickTRA()[pri:31, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:35 PST" name="clickTRA" finished-at="2026-02-20T14:31:40 PST" duration-ms="4067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickTRA -->
+        <test-method signature="clickTV()[pri:32, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:40 PST" name="clickTV" finished-at="2026-02-20T14:31:44 PST" duration-ms="4232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickTV -->
+        <test-method signature="clickWW()[pri:33, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:44 PST" name="clickWW" finished-at="2026-02-20T14:31:49 PST" duration-ms="5379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickWW -->
+        <test-method signature="clickWB()[pri:34, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:49 PST" name="clickWB" finished-at="2026-02-20T14:31:54 PST" duration-ms="4757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickWB -->
+        <test-method signature="clickWap()[pri:35, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:54 PST" name="clickWap" finished-at="2026-02-20T14:31:58 PST" duration-ms="4323" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickWap -->
+        <test-method signature="clickWBT()[pri:36, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:31:58 PST" name="clickWBT" finished-at="2026-02-20T14:32:05 PST" duration-ms="7218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickWBT -->
+        <test-method signature="clickWBM()[pri:37, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:32:05 PST" name="clickWBM" finished-at="2026-02-20T14:32:10 PST" duration-ms="4511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickWBM -->
+        <test-method signature="clickYTB()[pri:38, instance:com.example.new_project.testcase.ScenarioTestcase@77f80c04]" started-at="2026-02-20T14:32:10 PST" name="clickYTB" finished-at="2026-02-20T14:32:15 PST" duration-ms="5145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickYTB -->
+      </class> <!-- com.example.new_project.testcase.ScenarioTestcase -->
+      <class name="com.example.new_project.testcase.simpleSiteTestcase">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.example.new_project.testcase.simpleSiteTestcase@6aaceffd]" started-at="2026-02-20T14:24:41 PST" name="setup" finished-at="2026-02-20T14:24:44 PST" duration-ms="3151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="simple_Site()[pri:0, instance:com.example.new_project.testcase.simpleSiteTestcase@6aaceffd]" started-at="2026-02-20T14:24:45 PST" name="simple_Site" finished-at="2026-02-20T14:24:48 PST" duration-ms="3867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- simple_Site -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.example.new_project.testcase.simpleSiteTestcase@6aaceffd]" started-at="2026-02-20T14:40:28 PST" name="teardown" finished-at="2026-02-20T14:40:28 PST" duration-ms="857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.example.new_project.testcase.simpleSiteTestcase -->
+      <class name="com.example.new_project.testcase.whatManualtestcase">
+        <test-method signature="click_Manual()[pri:1, instance:com.example.new_project.testcase.whatManualtestcase@6ab778a]" started-at="2026-02-20T14:24:48 PST" name="click_Manual" finished-at="2026-02-20T14:24:55 PST" duration-ms="6578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Manual -->
+        <test-method signature="click_Manual_process()[pri:2, instance:com.example.new_project.testcase.whatManualtestcase@6ab778a]" started-at="2026-02-20T14:24:55 PST" name="click_Manual_process" finished-at="2026-02-20T14:25:02 PST" duration-ms="6613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Manual_process -->
+        <test-method signature="click_Manual_advantage()[pri:3, instance:com.example.new_project.testcase.whatManualtestcase@6ab778a]" started-at="2026-02-20T14:25:02 PST" name="click_Manual_advantage" finished-at="2026-02-20T14:25:09 PST" duration-ms="7232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Manual_advantage -->
+        <test-method signature="click_Manual_Disadvantage()[pri:4, instance:com.example.new_project.testcase.whatManualtestcase@6ab778a]" started-at="2026-02-20T14:25:09 PST" name="click_Manual_Disadvantage" finished-at="2026-02-20T14:25:14 PST" duration-ms="5056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Manual_Disadvantage -->
+        <test-method signature="click_Manual_Better()[pri:5, instance:com.example.new_project.testcase.whatManualtestcase@6ab778a]" started-at="2026-02-20T14:25:14 PST" name="click_Manual_Better" finished-at="2026-02-20T14:25:19 PST" duration-ms="5113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Manual_Better -->
+        <test-method signature="click_Manual_Myths()[pri:6, instance:com.example.new_project.testcase.whatManualtestcase@6ab778a]" started-at="2026-02-20T14:25:19 PST" name="click_Manual_Myths" finished-at="2026-02-20T14:25:25 PST" duration-ms="6240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Manual_Myths -->
+        <test-method signature="click_Manual_Conclusion()[pri:7, instance:com.example.new_project.testcase.whatManualtestcase@6ab778a]" started-at="2026-02-20T14:25:25 PST" name="click_Manual_Conclusion" finished-at="2026-02-20T14:25:30 PST" duration-ms="4960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Manual_Conclusion -->
+        <test-method signature="click_Manual_Recommand()[pri:8, instance:com.example.new_project.testcase.whatManualtestcase@6ab778a]" started-at="2026-02-20T14:25:30 PST" name="click_Manual_Recommand" finished-at="2026-02-20T14:25:35 PST" duration-ms="4484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- click_Manual_Recommand -->
+      </class> <!-- com.example.new_project.testcase.whatManualtestcase -->
+    </test> <!-- ArtTest -->
+  </suite> <!-- Art of Test Suite -->
+</testng-results>
